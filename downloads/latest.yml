@@ -1,8 +1,8 @@
 version: 1.0.0
 files:
   - url: WindowRec.Setup.1.0.0-x64.exe
-    sha512: DEhSWVdB12H0kuTDeMEhWQ5iFpV1gcFhLzdAjauXPAKlnW4PDoq2DJbJcRz8njJ1B/hpEl5scX/R7qpn0g4zJQ==
-    size: 508331694
+    sha512: AOBSNhSdQf1nO8V3KuOtet0kBZKt4k55hynypaVHalpDGsw2q+OYOEGJ8DginyTnPOoDctOeLxT1vZ56QZuBcw==
+    size: 558637138
 path: WindowRec.Setup.1.0.0-x64.exe
-sha512: DEhSWVdB12H0kuTDeMEhWQ5iFpV1gcFhLzdAjauXPAKlnW4PDoq2DJbJcRz8njJ1B/hpEl5scX/R7qpn0g4zJQ==
-releaseDate: '2026-12-27T14:05:01.579Z'
+sha512: AOBSNhSdQf1nO8V3KuOtet0kBZKt4k55hynypaVHalpDGsw2q+OYOEGJ8DginyTnPOoDctOeLxT1vZ56QZuBcw==
+releaseDate: '2026-12-30T04:49:01.694Z'
